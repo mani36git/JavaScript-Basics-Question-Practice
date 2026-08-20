@@ -1,183 +1,136 @@
-// //1)Even or Odd
+//1)Looping Through an Array
+//goal
+// Creat on array and print all values using four different loops:
+//for loop
+//forEach
+//for of
+//for in
 
-// const check = (num) => {
-//     if(num % 2 === 0){
-//         return "Even";
-//     }
-//     else{
-//         return "Odd";
-//     }
+//sample Data 
+//const numbers =[10,20,30,40];
+
+// for loop
+// const Num =[10,20,30,40];
+
+// for(let i=0; i < Num.length;i++){
+//     console.log(Num[i]);
 // }
 
-// console.log(check(4));
-// console.log(check(7));
-// console.log(check(0));
+//for Each loop
+
+// const Num =[10,20,30,40];
+// Num.forEach((value ) => {
+//     console.log(value);
+// });
+
+//for of loop
+// const Num =[10,20,30,40];
+// for(let item of Num){
+//     console.log(item);
+// }
+
+//for in Loop
+// const Num =[10,20,30,40];
+// for(let item in Num){
+//      console.log(Num[item]);
+// }
 
 
-// 2)Result Evaluator  Pass or Failsss
-
-// function Resultevaluator (marks){
-//     if(marks <0 || marks > 100){
-
-//         console.log("Invalid marks");
-//     return null;
-//     }
-
-//         if(marks >=50){
-//             return "Pass";
-//         }
-//         else {
-//             return "Fail";
-//         }
-//         }
-    
-//         console.log(Resultevaluator(75));
-//         console.log(Resultevaluator(40));
-//         console.log(Resultevaluator(120));
-
-// 3) Maximum Finder - Largest of Three Numbers
-
-//           const findmax = (a,b,c) =>{
-//             if (a >= b && a >= c){
-//                 return a;
-//         }
-//             else if (b >= a && b >= c){
-//                   return b;
-//                 }
-//                 else{
-//                     return c;
-//                 }
-//           }
-
-//           console.log(findmax(10,25,15));
-//           console.log(findmax(5,3,8));
-//           console.log(findmax(9,9,2));
-        
-
-//         4)Accumulator - Sum from 1 to N
-
-//         function sumTon(n){
-//             let sum =0;
-
-//             for(let i=1; i<=n; i++){
-//              sum = sum +i;
-//         }
-//         return sum;
-//     }
-//         console.log(sumTon(5));
-//         console.log(sumTon(10));
-
-
-//          5)Multiplication Table Generator
+//2) Loop Through an Object 
+//Goal
+//Creat an object and display all keys and values using a for..in loop.
+//sample Data
+//const student ={
+//name:"Bala",
+//age:21,
+//grade:"A"
+//};
  
-//          function printTable(n){
-//             for(let i=1; i<=10; i++)
-//          {
+// const student ={
+// name:"Bala",
+// age:21,
+// grade:"A"
+// };
 
-         
-//          console.log(n + "x"  + i + "=" +(n * i));
-//         }
-//     }
-//         printTable(3);
-
-      
-//        6) Digit Count Number Length Finder 
-       
-//        function Digitcounts(n){
-//           let count = 0;
-//           while(n > 0){
-//                n = Math.floor(n/10);
-//                count++;
-//           }
-       
-//        return count;
-//      }
-//      console.log(Digitcounts(1234));
-//      console.log(Digitcounts(9));
-//      console.log(Digitcounts(10000));
-
-//      7)Number Reverser
-
-//      function ReverseNumber(n){
-//           let = reversed = 0;
-
-//           while(n > 0){
-//                let digit = n % 10;
-//                reversed = reversed * 10 + digit;
-
-//                n = Math.floor(n/10)
-//           }
-    
-//        return reversed;
-//      }
-//       console.log(ReverseNumber(1234));
-//       console.log(ReverseNumber(500));
-//       console.log(ReverseNumber(91));
-
-
-
-//      8)Factorial Engine 
-
-//        function factorial(n){
-//           let result =1;
-//           for(let i=1; i<=n; i++){
-//                result = result * i; 
-//           }
-//             return result;
-
-//        }
-//        console.log(factorial(5));
-//        console.log(factorial(3));
-//        console.log(factorial(1));
-
- 
-//      9)Prime Validator 
-
-//      function isPrime(n) {
-//     if (n < 2) {
-//         return false;
-//     }
-
-//     for (let i = 2; i < n; i++) {
-//         if (n % i === 0) {
-//             return false;
-//         }
-//     }
-
-//     return true;
+// for(let key in student){
+//     console.log(key,student[key]);
 // }
 
-// console.log(isPrime(7));  
-// console.log(isPrime(10)); 
-// console.log(isPrime(2)); 
+
+//3) Using map()
+//Goal
+//Creat a new array where each number is reduced by 10.
+//sample Data
+//const marks=[50,60,70,80];
+
+//instructions 
+//using map() to subtract 10 from each value
+//Expected output 
+//[40,50,60,70]
+
+// const marks =[50,60,70,80];
+// const result = marks.map(function (mark){
+//     return mark-10;
+// });
+//  console.log(result);
 
 
-// //10)Pttern Builder - Star Triangle
-
-// function printPattern(n) {
-//     for (let i = 1; i <= n; i++) {
-//         let stars = "";
-
-//         for (let j = 1; j <= i; j++) {
-//             stars = stars + "*";
-//         }
-
-//         console.log(stars);
-//     }
-// }
-
-// printPattern(4);
+//4)Using filter()
+//Goal
+//Return numbers greater than 10.
+//Sample values = [5,12,8,25,3,15];
+//Instructions 
+//use filter() to keep only numbers greater than 10.
+//Expected Output
+//[12,25,15]
 
 
+// const values = [5,12,8,25,3,15];
+
+// const result =values.filter(function (value){
+//     return value > 10;
+// });
+// console.log(result);
 
 
-          
+//5) Using Reduce()
+//Goal 
+//find the total sum of all numbers in an array
+//Sample Data 
+//Const nums =[5,10,15,20];
+
+//Instructions 
+//Use reduce() to calculate the total.
+
+//Expected Output
+//50
+
+// const nums = [5,10,15,20];
+// const total = nums.reduce((sum, num) => sum + num, 0);
+// console.log(total);
 
 
-        
 
 
-    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
